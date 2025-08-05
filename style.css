@@ -1,0 +1,124 @@
+*{
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: beige;
+  }
+
+  .navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+
+  .navbar ul li a {
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.2s;
+  }
+  
+  .navbar ul li a:hover, .navbar ul li a.active {
+    opacity: 0.7;
+  }
+
+  .btn{
+    padding:20px;
+    background-color: #6c63ff;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    max-width: 100px;
+  }
+
+  .btn:hover {
+    background-color: #6865c4;
+    cursor: pointer;
+  }
+
+  .btn-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .form-container{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 400px;
+    margin: 30px auto;
+    background-color: beige;
+    color: black;
+    border-radius: 10px;
+    height: auto;
+    box-shadow: rgba(0, 0, 0, 0.288);
+  }
+
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .contact-form input, .contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .toggle-btn{
+    display: none;
+    width: 50px;
+    height: 50px;
+    border-color: #6865c4;
+    color: #6865c4;
+    font-weight: bold;
+    font-size: large;
+    border-radius: 5px;
+    background-color: white;
+    margin: 0 auto;
+  }
+
+  @media screen and (max-width: 768px){
+    .toggle-btn{
+        display: block;
+        
+        
+    }
+
+    .toggle-menu{
+        display:none;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: beige;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        padding: 1rem 2rem;
+      }
+    
+
+  }
+
